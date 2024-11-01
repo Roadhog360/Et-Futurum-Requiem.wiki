@@ -1,0 +1,2 @@
+# Welcome to the Et Futurum Requiem wiki! [UNDER CONSTRUCTION]
+Here you will find a list of the features, via their config options and what they enable. This wiki will also outline any known parity differences in blocks and items, as well as a link to a corresponding issue if one exists.
