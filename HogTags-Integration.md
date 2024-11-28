@@ -8,7 +8,7 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Used by bees to determine which items will trigger "love mode" in them, allowing the user to define custom flowers if they are not picked up automatically.
 - `minecraft:bee_attractive` (Block Tag)
   - Used by bees to determine what blocks they may seek out and attempt to derive pollen from, allowing the user to define custom flowers if they are not picked up automatically.
-  - If an oak, birch or cherry tree is within a 2x1x2 range of any block with this tag, the tree has a small chance to grow with a bee nest containing 2-3 bees.
+  - If an oak, birch or cherry sapling is within a 2x1x2 range of any block with this tag, the sapling has a small chance to grow with a bee nest containing 2-3 bees.
 - `minecraft:bee_growables` (Block Tag)
   - Used by bees to determine what blocks they will attempt to apply their pollen to. Blocks in this tag must implement the `IGrowable` interface. Bees will ignore tagged blocks that do not implement this interface.
   - The bees only use it to check if the crop is fully grown. They don't use the growing function to advance the crops' state as that is for bone meal, and often advanced multiple stages when bees only advance a crop by one stage, so they just add 1 meta to the block.
