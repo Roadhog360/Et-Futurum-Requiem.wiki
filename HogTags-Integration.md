@@ -1,20 +1,21 @@
 Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [HogTags](https://github.com/Roadhog360/HogUtils/wiki/HogTags) system to determine how certain backported features shall function.
 
 ## Backported Tags
-- `minecraft:brewing_fuel`
+- `minecraft:brewing_fuel` (Item Tag)
   - Used by new brewing stands to determine what fuels can be placed in the fuel slot. See [BrewingFuelRegistry](https://github.com/Roadhog360/Et-Futurum-Requiem/blob/master/src/main/java/ganymedes01/etfuturum/api/BrewingFuelRegistry.java) in the api for specifying a custom amount of potions the fuel can brew.
   - If this tag is empty, brewing stands will not have a fuel slot or fuel gauge, and can brew potions for free.
-- `minecraft:bee_foods`
+- `minecraft:bee_foods` (Item Tag)
   - Used by bees to determine which items will trigger "love mode" in them, allowing the user to define custom flowers if they are not picked up automatically.
-- `minecraft:bee_attractive`
+- `minecraft:bee_attractive` (Block Tag)
   - Used by bees to determine what blocks they may seek out and attempt to derive pollen from, allowing the user to define custom flowers if they are not picked up automatically.
-- `minecraft:bee_growables`
+  - If an oak, birch or cherry tree is within a 2x1x2 range of any block with this tag, the tree has a small chance to grow with a bee nest containing 2-3 bees.
+- `minecraft:bee_growables` (Block Tag)
   - Used by bees to determine what blocks they will attempt to apply their pollen to. Blocks in this tag must implement the `IGrowable` interface. Bees will ignore tagged blocks that do not implement this interface.
   - The bees only use it to check if the crop is fully grown. They don't use the growing function to advance the crops' state as that is for bone meal, and often advanced multiple stages when bees only advance a crop by one stage, so they just add 1 meta to the block.
   - A custom interface `IBeePollinatable` is planned to allow non-`IGrowable` blocks to "bee" pollinatable as well as define other behaviors if adding 1 to the metadata is incorrect.
   - In vanilla Minecraft, this tag exists but isn't actually used by bees or anything else.
 
 ## Custom Tags
-- `etfuturum:enchantment_fuel`
+- `etfuturum:enchantment_fuel` (Item Tag)
   - Used by enchantment tables to determine what items are valid to place into the fuel slot of an enchantment table.
   - If this tag is empty, enchantment tables will not have a fuel slot and can enchant items for free.
