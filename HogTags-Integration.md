@@ -14,8 +14,15 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - The bees only use it to check if the crop is fully grown. They don't use the growing function to advance the crops' state as that is for bone meal, and often advanced multiple stages when bees only advance a crop by one stage, so they just add 1 meta to the block.
   - A custom interface `IBeePollinatable` is planned to allow non-`IGrowable` blocks to "bee" pollinatable as well as define other behaviors if adding 1 to the metadata is incorrect.
   - In vanilla Minecraft, this tag exists but isn't actually used by bees or anything else.
+- `minecraft:mineable/hoe` (Block tag)
+  - Blocks in this tag are mined faster by hoes.
+- `minecraft:campfires` (Block tag)
+  - Used by campfires.
 
 ## Custom Tags
 - `etfuturum:enchantment_fuel` (Item Tag)
   - Used by enchantment tables to determine what items are valid to place into the fuel slot of an enchantment table.
   - If this tag is empty, enchantment tables will not have a fuel slot and can enchant items for free.
+- `etfuturum:bee_hive_fumigator` (Block tag)
+  - Blocks in this tag will cause bees to not become aggressive when taking honey from them.
+  - Inherits the `minecraft:campfires` tag.
