@@ -10,9 +10,11 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Used by bees to determine what blocks they may seek out and attempt to derive pollen from, allowing the user to define custom flowers if they are not picked up automatically.
   - If an oak, birch or cherry sapling is within a 2x1x2 range of any block with this tag, the sapling has a small chance to grow with a bee nest containing 2-3 bees.
 - `minecraft:bee_growables` (Block Tag)
-  - Used by bees to determine what blocks they will attempt to apply their pollen to. Blocks in this tag must implement the `IGrowable` interface. Bees will ignore tagged blocks that do not implement this interface.
-  - The bees only use it to check if the crop is fully grown. They don't use the growing function to advance the crops' state as that is for bone meal, and often advanced multiple stages when bees only advance a crop by one stage, so they just add 1 meta to the block.
-  - A custom interface `IBeePollinatable` is planned to allow non-`IGrowable` blocks to "bee" pollinatable as well as define other behaviors if adding 1 to the metadata is incorrect.
+  - Used by bees to determine what blocks they will attempt to apply their pollen to.
+  - Blocks in this tag must implement the `IGrowable` or `IBeeGrowable` interface. Bees will ignore tagged blocks that do not implement either interface.
+  - The bees only use `IGrowable` to check if the crop is fully grown. They don't use the growing function to advance the crops' state as that is for bone meal, and often advanced multiple stages when bees only advance a crop by one stage, so they just add 1 meta to the block.
+  - If the block implements `IBeeGrowable`, the bee will use that function to determine how to grow the crop, instead of always adding 1 to the metadata.
+  - If the block implements `IGrowable` and `IBeeGrowable`, `IBeeGrowable` will take priority. `IBeeGrowable` should be used if adding 1 to the meta introduces incorrect behavior, or simply untag your crop.
   - In vanilla Minecraft, this tag exists but isn't actually used by bees or anything else.
 - `minecraft:mineable/hoe` (Block tag)
   - Blocks in this tag are mined faster by hoes.
