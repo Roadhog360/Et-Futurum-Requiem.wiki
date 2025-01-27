@@ -26,7 +26,7 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Used by enchantment tables to determine what items are valid to place into the fuel slot of an enchantment table.
   - If this tag is empty, enchantment tables will not have a fuel slot and can enchant items for free.
 - `etfuturum:bee_hive_fumigator` (Block tag)
-  - Blocks in this tag will cause bees to not become aggressive when taking honey from them.
+  - Blocks in this tag will cause bees to not become aggressive when taking honey from them, if it is 3 or less blocks below the nest, and has no solid block obstructing it.
   - Inherits the `minecraft:campfires` tag.
 - `etfuturum:deepslate_ore_base` (Block tag)
   - Blocks in this tag will cause ores that generate over/under it to become their deepslate variants, using the DeepslateOreRegistry API to choose what the block becomes.
