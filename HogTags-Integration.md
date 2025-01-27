@@ -26,3 +26,5 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
 - `etfuturum:bee_hive_fumigator` (Block tag)
   - Blocks in this tag will cause bees to not become aggressive when taking honey from them.
   - Inherits the `minecraft:campfires` tag.
+- `etfuturum:deepslate_ore_base` (Block tag)
+  - Blocks in this tag will cause ores that generate over/under it to become their deepslate variants, using the DeepslateOreRegistry API to choose what the block becomes.
