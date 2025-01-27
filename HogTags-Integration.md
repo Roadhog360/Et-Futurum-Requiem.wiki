@@ -28,3 +28,11 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Inherits the `minecraft:campfires` tag.
 - `etfuturum:deepslate_ore_base` (Block tag)
   - Blocks in this tag will cause ores that generate over/under it to become their deepslate variants, using the DeepslateOreRegistry API to choose what the block becomes.
+- `etfuturum:piston_slime_blocks`
+  - Blocks in this tag stick to other blocks when pushed/pulled by pistons, except for blocks in `etfuturum:piston_honey_blocks`.
+  - They also will cause entities to bounce when pushing up against them.
+- `etfuturum:piston_honey_blocks`
+  - Blocks in this tag stick to other blocks when pushed/pulled by pistons, except for blocks in `etfuturum:piston_slime_blocks`.
+  - They also will cause entities standing on them to be dragged along with it.
+- `etfuturum:piston_slick_blocks`
+  - Blocks in this tag won't stick to sticky pistons or either of the above tagged blocks when pulled.
