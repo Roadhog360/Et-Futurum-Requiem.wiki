@@ -20,6 +20,10 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Blocks in this tag are mined faster by hoes.
 - `minecraft:campfires` (Block tag)
   - Used by campfires.
+- `minecraft:deepslate_ore_replaceables`
+  - Overworld ores can generate in blocks in this tag, and if they do, they become their deepslate variant.
+- `minecraft:crystal_sound_blocks`
+  - Blocks in this tag will play a chiming sound when walked over, in addition to the block's normal stepping sound.
 
 ## Custom Tags
 - `etfuturum:enchantment_fuel` (Item Tag)
