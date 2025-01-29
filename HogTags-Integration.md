@@ -24,6 +24,8 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Overworld ores can generate in blocks in this tag, and if they do, they become their deepslate variant.
 - `minecraft:crystal_sound_blocks`
   - Blocks in this tag will play a chiming sound when walked over, in addition to the block's normal stepping sound.
+- `minecraft:moss_replaceable`
+  - Blocks in this tag can be replaced with moss blocks when a nearby moss block has bone meal applied to it.
 
 ## Custom Tags
 - `etfuturum:enchantment_fuel` (Item Tag)
