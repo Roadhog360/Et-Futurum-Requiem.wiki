@@ -15,7 +15,7 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Used by bees to determine what blocks they will attempt to apply their pollen to.
   - Blocks in this tag must implement the `IGrowable` or `IBeeGrowable` interface. Bees will ignore tagged blocks that do not implement either interface.
   - The bees only use `IGrowable` to check if the crop is fully grown. They don't use the growing function to advance the crops' state as that is for bone meal, and often advanced multiple stages when bees only advance a crop by one stage, so they just add 1 meta to the block.
-  - If the block implements `IBeeGrowable`, the bee will use that function to determine how to grow the crop, instead of always adding 1 to the metadata.
+  - If the block implements `IBeeGrowable`, the bee will use the provided functions to determine how to grow the crop, instead of always adding 1 to the metadata.
   - If the block implements `IGrowable` and `IBeeGrowable`, `IBeeGrowable` will take priority. `IBeeGrowable` should be used if adding 1 to the meta introduces incorrect behavior, or simply untag your crop.
   - In vanilla Minecraft, this tag exists but isn't actually used by bees or anything else.
 - `minecraft:mineable/hoe`
