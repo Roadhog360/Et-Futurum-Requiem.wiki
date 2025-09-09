@@ -48,6 +48,8 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - They also will cause entities standing on them to be dragged along with it.
 - `etfuturum:piston_slick_blocks`
   - Blocks in this tag won't stick to sticky pistons or either of the above tagged blocks when pulled.
+- `etfuturum:spectators_cannot_interact`
+  - Blocks in this tag are blacklisted from spectator interactions. This tag only does anything if the spectator could interact with the block in the first place.
 ### Biome Tags
 - `etfuturum:has_feature/fossil`
   - Biomes in this tag can have fossils generate in them.
