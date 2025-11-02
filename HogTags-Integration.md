@@ -50,11 +50,12 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Blocks in this tag won't stick to sticky pistons or either of the above tagged blocks when pulled.
 - `etfuturum:spectators_cannot_interact`
   - Blocks in this tag are blacklisted from spectator interactions. This tag only does anything if the spectator could interact with the block in the first place.
-- `etfuturum:downward_bubble_column_support_blocks`
+- `etfuturum:downward_bubble_column_supports`
   - Blocks in this tag can create downwards bubble columns, also known as whirlpools
-- `etfuturum:upward_bubble_column_support_blocks`
+- `etfuturum:upward_bubble_column_supports`
   - Blocks in this tag can create upwards bubble columns, also known as bubble elevators
-### Biome Tags
+- `etfuturum:pathables`
+  - Blocks in this tag ### Biome Tags
 - `etfuturum:has_feature/fossil`
   - Biomes in this tag can have fossils generate in them.
 - `etfuturum:has_decorator/sweet_berry_bushes`
