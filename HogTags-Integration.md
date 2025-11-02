@@ -34,6 +34,10 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
 - `etfuturum:enchantment_fuel`
   - Used by enchantment tables to determine what items are valid to place into the fuel slot of an enchantment table.
   - If this tag is empty, enchantment tables will not have a fuel slot and can enchant items for free.
+- `etfuturum:dirt_path_tools`
+  - Items in this tag are able to turn blocks in the `etfuturum:pathables` into dirt path blocks.
+- `etfuturum:stripped_log_tools`
+  - Items in this tag are able to turn compatible logs into stripped logs.
 ### Block Tags
 - `etfuturum:bee_hive_fumigator`
   - Blocks in this tag will cause bees to not become aggressive when taking honey from them, if it is 3 or less blocks below the nest, and has no solid block obstructing it.
@@ -55,7 +59,8 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
 - `etfuturum:upward_bubble_column_supports`
   - Blocks in this tag can create upwards bubble columns, also known as bubble elevators
 - `etfuturum:pathables`
-  - Blocks in this tag ### Biome Tags
+  - Blocks in this tag can be turned into a dirt path, when clicked on with an item that is in the `etfuturum:dirt_path_tools` tag.
+### Biome Tags
 - `etfuturum:has_feature/fossil`
   - Biomes in this tag can have fossils generate in them.
 - `etfuturum:has_decorator/sweet_berry_bushes`
