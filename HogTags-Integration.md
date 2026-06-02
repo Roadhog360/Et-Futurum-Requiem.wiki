@@ -35,7 +35,7 @@ Et Futurum makes use of the [HogUtils](https://github.com/Roadhog360/HogUtils) [
   - Used by enchantment tables to determine what items are valid to place into the fuel slot of an enchantment table.
   - If this tag is empty, enchantment tables will not have a fuel slot and can enchant items for free.
 - `etfuturum:dirt_path_tools`
-  - Items in this tag are able to turn blocks in the `etfuturum:pathables` into dirt path blocks.
+  - Items in this tag are able to turn blocks in the `etfuturum:pathables` into dirt path blocks. Items that have durability will be damaged.
 - `etfuturum:stripped_log_tools`
   - Items in this tag are able to turn compatible logs into stripped logs.
 ### Block Tags
